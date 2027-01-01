@@ -34,11 +34,11 @@ This sequence is not treated as established physics. The original decoding was e
 2. [Mathematical foundations](docs/core/06_PI_MATH_FOUNDATIONS.md)
 3. [Core theory](docs/core/01_THEORY.md)
 4. [Decoding pipeline](docs/decoding/01_PIPELINE.md)
-5. [Comparative structural convergence](wiki/10-Authors-and-Convergences.md)
+5. [Comparative structural convergence](https://github.com/Rejean-McCormick/Pi-Theory/wiki/10-Authors-and-Convergences)
 6. [Scientific status and open problems](docs/core/05_OPEN_PROBLEMS.md)
 7. [Research program](docs/research/04_ROADMAP.md)
 
-The `wiki/` directory contains a gentler public introduction designed for readers who do not already know the project.
+The [project wiki](https://github.com/Rejean-McCormick/Pi-Theory/wiki) introduces Pi Theory to new readers.
 
 ## Epistemic rule
 

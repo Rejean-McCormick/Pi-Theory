@@ -6,7 +6,7 @@ GitHub stores a Wiki in a separate repository named:
 YOUR_REPOSITORY.wiki.git
 ```
 
-Copy the contents of the `wiki/` directory into that Wiki repository.
+The [project wiki](https://github.com/Rejean-McCormick/Pi-Theory/wiki) is maintained in a separate checkout. In a local workspace, use `Pi-Theory.wiki/` for the wiki pages and `Pi_Theory/` for the main repository.
 
 The required landing page is `Home.md`.
 
